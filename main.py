@@ -31,7 +31,7 @@ STATE_FILE = DATA_DIR / "state.json"
 MSK = dt.timezone(dt.timedelta(hours=3))
 
 # После обновления кода сверка запускается сразу, не дожидаясь понедельника
-CODE_VERSION = 2
+CODE_VERSION = 3
 
 FSA = "https://pub.fsa.gov.ru"
 # Учётка, под которой сайт pub.fsa.gov.ru сам ходит в свой API для анонимных посетителей
